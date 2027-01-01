@@ -12,10 +12,10 @@ java {
     withJavadocJar()
 }
 dependencies {
-    api("com.fasterxml.jackson.core:jackson-databind:2.19.2")
-    implementation("com.google.re2j:re2j:1.7")
-    implementation("com.networknt:json-schema-validator:1.5.9")
-    testImplementation(platform("org.junit:junit-bom:5.13.4"))
+    api("com.fasterxml.jackson.core:jackson-databind:2.23.1")
+    implementation("com.google.re2j:re2j:1.9")
+    implementation("com.networknt:json-schema-validator:3.0.9")
+    testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
