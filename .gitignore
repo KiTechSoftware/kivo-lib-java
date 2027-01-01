@@ -1,4 +1,21 @@
-.gradle/
-build/
-.idea/
+# Gradle and JVM
+/.gradle/
+/build/
+/out/
+*.class
 *.iml
+hs_err_pid*
+replay_pid*
+/local.properties
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary checkout used by release qualification
+/.kivo-workspace/
